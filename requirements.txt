@@ -1,0 +1,9 @@
+pandas>=2.2
+numpy
+requests
+plotly>=6.1
+kaleido>=1.0
+jupyter
+nbconvert
+python-docx
+pillow

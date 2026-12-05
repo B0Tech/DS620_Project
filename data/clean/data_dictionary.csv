@@ -1,0 +1,15 @@
+column,type,distinct,missing_%
+sr_number,ID (text),1269293,0.0
+sr_type,categorical,104,0.0
+sr_short_code,categorical,104,0.0
+owner_department,categorical,13,0.0
+status,categorical (Open/Completed/Canceled),3,0.0
+origin,categorical (channel),32,0.0
+created_date,datetime,1173007,0.0
+closed_date,datetime,1057757,2.29
+duplicate,boolean,2,0.0
+parent_sr_number,ID (text),44706,94.24
+ward,categorical (1–50),50,0.15
+community_area,categorical (1–77),77,0.15
+latitude,numeric (degrees),225079,0.09
+longitude,numeric (degrees),235991,0.09

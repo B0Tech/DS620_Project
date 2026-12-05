@@ -1,0 +1,50 @@
+{
+  "rows_downloaded": 1269293,
+  "rows_clean": 768076,
+  "info_only_excluded_at_source": 691301,
+  "normal_day": 2106,
+  "busiest_day": "16 May 2025",
+  "busiest_total": 6347,
+  "busiest_x": 3.0,
+  "weather_requests": 97251,
+  "tree_emergency_peak": 2739,
+  "tree_emergency_normal": 34.0,
+  "basement_peak": 3653,
+  "basement_normal": 8.0,
+  "aug_flood_top10_share": 0.884,
+  "aug_flood_requests": 9684,
+  "flood_rank_corr": 0.63,
+  "flood_repeat_wards": [
+    8,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    23
+  ],
+  "tree_backlog_pre": 1395,
+  "tree_backlog_peak": 6220,
+  "tree_backlog_peak_day": "20 May",
+  "tree_backlog_recovered": "01 July",
+  "tree_backlog_days": 42,
+  "waits": [
+    {
+      "type": "Tree Emergency",
+      "storm_n": 4653,
+      "storm_median": 2.18,
+      "rest_median": 0.74,
+      "storm_p90": 8.21,
+      "rest_p90": 3.98
+    },
+    {
+      "type": "Tree Debris Clean-Up Request",
+      "storm_n": 1760,
+      "storm_median": 6.92,
+      "rest_median": 9.81,
+      "storm_p90": 13.27,
+      "rest_p90": 56.74
+    }
+  ]
+}
